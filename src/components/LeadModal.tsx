@@ -199,23 +199,21 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
           ) : (
             <>
               {/* Header */}
-              <div className="p-6 md:p-8 border-b border-white/5">
+              <div className={isWaitingList ? 'px-6 pt-6 md:px-8 md:pt-8' : 'p-6 md:p-8 border-b border-white/5'}>
                 <button
                   onClick={onClose}
-                  className="absolute top-6 right-6 p-2 text-white/40 hover:text-white transition-colors"
+                  className={isWaitingList
+                    ? 'absolute top-4 right-4 p-2 text-white/40 hover:text-white transition-colors cursor-pointer'
+                    : 'absolute top-6 right-6 p-2 text-white/40 hover:text-white transition-colors'}
                 >
                   <X className="w-6 h-6" />
                 </button>
-                <h2 className="text-3xl md:text-4xl font-bold text-white uppercase tracking-tight font-primary mb-2">
-                  {isWaitingList ? 'Lista de Espera' : 'Falta Pouco!'}
+                <h2 className={isWaitingList
+                  ? 'text-xl md:text-2xl font-bold font-primary text-white uppercase tracking-tight text-center'
+                  : 'text-3xl md:text-4xl font-bold text-white uppercase tracking-tight font-primary mb-2'}>
+                  {isWaitingList ? 'Preencha suas informações' : 'Falta Pouco!'}
                 </h2>
-                {isWaitingList ? (
-                  <div className="bg-[var(--color-brand-primary)]/10 border border-[var(--color-brand-primary)]/30 rounded-lg p-4 mt-2 mb-4 shadow-inner">
-                    <p className="text-white font-primary font-bold text-sm md:text-base leading-relaxed text-left">
-                      Preencha os dados abaixo para entrar na lista de espera da Pós IA.MA e garantir um <span className="text-[var(--color-brand-primary)]">desconto exclusivo</span>.
-                    </p>
-                  </div>
-                ) : (
+                {!isWaitingList && (
                   <p className="text-[var(--color-brand-light)]/60 font-secondary text-sm md:text-base mt-2">
                     Preencha os dados abaixo para continuar sua inscrição na Pós IA.MA.
                   </p>
@@ -331,17 +329,19 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full mt-4 bg-brand-gradient text-[var(--color-brand-dark)] font-bold py-5 rounded-xl uppercase tracking-widest hover:scale-[1.02] active:scale-[0.98] transition-all disabled:opacity-50 disabled:hover:scale-100 flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(124,191,57,0.3)] cursor-pointer"
+                  className={isWaitingList
+                    ? 'w-full bg-brand-gradient text-[var(--color-brand-dark)] font-black uppercase tracking-wider py-5 px-6 text-base md:text-lg rounded-xl flex items-center justify-center gap-3 hover:scale-[1.02] active:scale-[0.98] transition-all disabled:opacity-50 disabled:hover:scale-100 font-primary mt-6 cursor-pointer shadow-lg shadow-[var(--color-brand-primary)]/20'
+                    : 'w-full mt-4 bg-brand-gradient text-[var(--color-brand-dark)] font-bold py-5 rounded-xl uppercase tracking-widest hover:scale-[1.02] active:scale-[0.98] transition-all disabled:opacity-50 disabled:hover:scale-100 flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(124,191,57,0.3)] cursor-pointer'}
                 >
                   {isSubmitting ? (
                     <>
-                      <Loader2 className="w-5 h-5 animate-spin" />
+                      <Loader2 className={isWaitingList ? "w-6 h-6 animate-spin" : "w-5 h-5 animate-spin"} />
                       Processando...
                     </>
                   ) : (
                     <>
-                      {isWaitingList ? 'Entrar na Lista de Espera' : 'Continuar para Inscrição'}
-                      <Send className="w-5 h-5" />
+                      <span>{isWaitingList ? 'Quero me inscrever' : 'Continuar para Inscrição'}</span>
+                      {!isWaitingList && <Send className="w-5 h-5" />}
                     </>
                   )}
                 </button>
