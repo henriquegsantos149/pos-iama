@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, Loader2, Check } from 'lucide-react';
 import { trackMeta } from '../lib/meta';
+import WaitingListStartOptions from './WaitingListStartOptions';
 
 interface LeadModalProps {
   isOpen: boolean;
@@ -185,6 +186,10 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
               <h2 className="text-3xl font-bold text-white uppercase tracking-tight font-primary">
                 Inscrição Confirmada!
               </h2>
+              {isWaitingList ? (
+                <WaitingListStartOptions />
+              ) : (
+                <>
               <p className="text-[var(--color-brand-light)]/70 font-secondary max-w-sm mx-auto leading-relaxed">
                 Ficamos muito felizes pelo seu interesse em se especializar conosco! Nossa equipe entrará em contato com você em breve.
               </p>
@@ -195,6 +200,8 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
               >
                 Fechar
               </button>
+                </>
+              )}
             </div>
           ) : (
             <>
