@@ -1,4 +1,4 @@
-const message = 'Olá! Acabei de me inscrever na lista de espera da Pós IA.MA e quero começar em 2027. Podem me orientar sobre a próxima turma e a matrícula?';
+const message = 'Olá! Tenho interesse na Pós IA.MA e quero começar em 2027. Podem me orientar sobre a turma e as condições de matrícula?';
 
 const buttonClass = 'rounded-xl bg-yellow-400 px-4 py-3 font-bold text-black hover:bg-yellow-300';
 
