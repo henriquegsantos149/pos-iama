@@ -187,7 +187,7 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
                 Inscrição Confirmada!
               </h2>
               {isWaitingList ? (
-                <WaitingListStartOptions />
+                <WaitingListStartOptions onClose={onClose} />
               ) : (
                 <>
               <p className="text-[var(--color-brand-light)]/70 font-secondary max-w-sm mx-auto leading-relaxed">
