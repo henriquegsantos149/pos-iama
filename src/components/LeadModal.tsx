@@ -119,7 +119,7 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl, isWaitingList 
             utm_source: urlParams.get('LISTA_DE_ESPERA_POS_IAMA_UTM_SOURCE') || urlParams.get('utm_source') || '',
             utm_medium: urlParams.get('LISTA_DE_ESPERA_POS_IAMA_UTM_MEDIUM') || urlParams.get('utm_medium') || '',
             utm_campaign: urlParams.get('LISTA_DE_ESPERA_POS_IAMA_UTM_CAMPAIGN') || urlParams.get('utm_campaign') || '',
-            utm_content: urlParams.get('PACOTAO_QGIS_UTM_CONTENT') || urlParams.get('utm_content') || '',
+            utm_content: urlParams.get('LISTA_DE_ESPERA_POS_IAMA_UTM_CONTENT') || urlParams.get('PACOTAO_QGIS_UTM_CONTENT') || urlParams.get('utm_content') || '',
             utm_term: urlParams.get('LISTA_DE_ESPERA_POS_IAMA_UTM_TERM') || urlParams.get('utm_term') || ''
           };
 
