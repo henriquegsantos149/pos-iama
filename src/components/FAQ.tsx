@@ -1,4 +1,3 @@
-import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 
@@ -21,7 +20,7 @@ const faqs = [
   },
   {
     q: "O diploma é reconhecido pelo MEC?",
-    a: "Sim. A nossa pós-graduação é chancelada pela Anhanguera, uma instituição de ensino reconhecida com nota máxima (Nota 5) pelo MEC. O diploma emitido é de Especialização (Lato Sensu) e tem validade em todo o território nacional."
+    a: "Sim, o certificado é válido em todo o país. Ele é emitido pelo Centro Universitário Anhanguera Pitágoras Unopar de Niterói, instituição credenciada pelo MEC e com nota 5 em educação a distância (CI-EaD, 2019). Como toda pós-graduação lato sensu, o curso não passa por reconhecimento individual: o que o MEC avalia é a instituição que certifica."
   },
   {
     q: "Como funciona o suporte para tirar dúvidas de código ou projetos?",
@@ -59,6 +58,7 @@ export default function FAQ({ bgVariant = 'light' }: FAQProps) {
             return (
               <div key={index} className="shape-leaf bg-white border border-black/10 overflow-hidden transition-all duration-300 hover:border-[var(--color-brand-primary)]/50 shadow-md">
                 <button
+                  aria-expanded={isOpen}
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="w-full px-8 py-6 flex items-center justify-between gap-4 text-left"
                 >
@@ -67,20 +67,14 @@ export default function FAQ({ bgVariant = 'light' }: FAQProps) {
                   </span>
                   <ChevronDown className={`w-5 h-5 shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180 text-[var(--color-brand-secondary)]' : 'text-[var(--color-brand-dark)]/40'}`} />
                 </button>
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3 }}
-                    >
-                      <div className="px-8 pb-8 text-[var(--color-brand-dark)]/70 font-secondary leading-relaxed border-t border-black/5 pt-4">
-                        {faq.a}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                {/* Always rendered: crawlers and AI bots read the answer without a click */}
+                <div className={`grid transition-all duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
+                  <div className="overflow-hidden">
+                  <div className="px-8 pb-8 text-[var(--color-brand-dark)]/70 font-secondary leading-relaxed border-t border-black/5 pt-4">
+                    {faq.a}
+                  </div>
+                  </div>
+                </div>
               </div>
             );
           })}

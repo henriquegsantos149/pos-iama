@@ -112,13 +112,13 @@ export default function CourseInfo() {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-brand-gradient opacity-[0.08] blur-[50px] pointer-events-none"></div>
 
             <div className="relative z-10">
-              <h3 className="text-base md:text-lg font-bold text-[var(--color-brand-dark)] font-primary uppercase tracking-wide">Nota 5 no MEC</h3>
+              <h3 className="text-base md:text-lg font-bold text-[var(--color-brand-dark)] font-primary uppercase tracking-wide">Anhanguera: nota 5 no MEC em EaD</h3>
             </div>
 
             <div className="relative z-10">
               <img 
                 src={`${import.meta.env.BASE_URL}mec-badge.webp`} 
-                alt="Selo do MEC - Reconhecimento pelo Ministério da Educação com Nota Máxima" 
+                alt="Selo da nota 5 no MEC em educação a distância, da Anhanguera" 
                 className="h-20 md:h-24 w-auto object-contain"
                 loading="lazy"
               />
