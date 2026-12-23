@@ -41,7 +41,7 @@ export default function Privacy() {
             autorizado, alteração, divulgação ou destruição. De acordo com a Lei Geral de Proteção de Dados (LGPD), você tem 
             o direito de solicitar o acesso, a correção, a portabilidade ou a exclusão dos seus dados pessoais a qualquer momento. 
             Para exercer esses direitos, ou se tiver qualquer dúvida sobre nossas práticas de privacidade, por favor, entre em contato 
-            conosco através do e-mail: <strong>contato@ambientalpro.com.br</strong>.
+            conosco através do e-mail: <strong>henrique@ambientalpro.com.br</strong>.
           </p>
         </div>
       </main>

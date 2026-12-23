@@ -27,7 +27,7 @@ export default function Contact() {
             <ul className="space-y-4">
               <li>
                 <strong className="text-[var(--color-brand-primary)] block">E-mail:</strong>
-                <a href="mailto:contato@ambientalpro.com.br" className="hover:text-white transition-colors">contato@ambientalpro.com.br</a>
+                <a href="mailto:henrique@ambientalpro.com.br" className="hover:text-white transition-colors">henrique@ambientalpro.com.br</a>
               </li>
               <li>
                 <strong className="text-[var(--color-brand-primary)] block">WhatsApp:</strong>
