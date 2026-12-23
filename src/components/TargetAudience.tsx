@@ -47,7 +47,7 @@ export default function TargetAudience() {
               <div key={i} className="bg-black/[0.03] border border-black/10 p-5 shape-leaf group hover:border-[var(--color-brand-primary)]/40 transition-all">
                 <div className="flex items-center gap-3 mb-2">
                   <CheckCircle className="w-5 h-5 text-[var(--color-brand-primary)] shrink-0 group-hover:scale-110 transition-transform" />
-                  <h4 className="font-bold text-[var(--color-brand-dark)] uppercase font-primary tracking-wide text-base">{item.title}</h4>
+                  <h3 className="font-bold text-[var(--color-brand-dark)] uppercase font-primary tracking-wide text-base">{item.title}</h3>
                 </div>
                 <p className="text-base text-[var(--color-brand-dark)]/85 font-secondary pl-8 leading-relaxed">{item.desc}</p>
               </div>

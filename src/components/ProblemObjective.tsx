@@ -71,15 +71,12 @@ export default function ProblemObjective() {
                   <p>
                     A IA eliminou a barreira técnica. Quem vive o problema em campo agora tem o poder de criar o próprio sistema para resolvê-lo.
                   </p>
-                  <p>
-                    Esta janela de oportunidade é única e não ficará aberta para sempre.
-                  </p>
                 </div>
               </div>
 
               <div className="mt-8 pt-6 border-t border-white/5 flex items-center gap-3 text-[var(--color-brand-primary)] font-bold italic font-secondary text-sm">
                 <TrendingUp className="w-5 h-5 shrink-0" />
-                <span>Essa pós é o seu hedge contra a comoditização da profissão.</span>
+                <span>Esta pós protege sua carreira da automação das análises rotineiras.</span>
               </div>
             </div>
           </motion.div>

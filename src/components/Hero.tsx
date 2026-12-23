@@ -71,7 +71,7 @@ export default function Hero({ onOpenModal, isWaitingList = false }: HeroProps) 
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-lg md:text-xl text-[var(--color-brand-light)]/70 mb-8 md:mb-10 max-w-3xl leading-relaxed font-secondary"
         >
-          Aprenda a arquitetar sistemas de IA e criar soluções automatizadas aplicadas ao setor ambiental. A formação definitiva para liderar o mercado.
+          Aprenda a arquitetar sistemas de IA e criar soluções automatizadas aplicadas ao setor ambiental. São 11 eixos temáticos, de machine learning a agentes autônomos e gêmeos digitais.
         </motion.p>
 
         <motion.div
