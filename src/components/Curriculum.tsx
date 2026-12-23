@@ -34,7 +34,7 @@ const modules = [
   },
 
   {
-    title: "Engenharia de software: ciclo de vida e metodologias de desenvolvimento",
+    title: "Conceitos gerais e principais abordagens de desenvolvimento do software",
     objective: "Dominar os princípios da engenharia de software, ciclos de vida de sistemas e as diferentes abordagens e metodologias de desenvolvimento.",
     practicalFocus: "Metodologias ágeis e tradicionais; Ciclo de vida e qualidade de software; Conceitos fundamentais de arquitetura e documentação de sistemas.",
     faculty: "Especialistas Convidados"
